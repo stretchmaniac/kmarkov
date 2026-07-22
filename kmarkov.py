@@ -540,7 +540,6 @@ class KMarkov:
             self._printFareyPQError("tripleAtFareyIndex", p, q)
             return None
         
-        print(loc.matchingTreeNode.value)
         return loc.matchingTreeNode.nodeValueAtFareyIndex(p, q)
     
     # Determines whether a route is well-formed or not.
@@ -755,6 +754,10 @@ class KMarkov:
         a, b, c = triple
         return (a, b, 3*a*b - c + self.k*(3*a*b - a - b))
     
+    # Generates a latex tree of triples for use in the "forest" package.
+    # rootTriple: The subtree to generate. May be degenerate.
+    # nodeCriteria: Any subtree of a triple with nodeCriteria(triple) == false will not 
+    #               be included in the output.
     def generateLaTeXTree(self, rootTriple: Triple, nodeCriteria: Callable[[Triple, int], bool]) -> str:
         tokens: list[str] = ["\\begin{forest}\n"]
 
