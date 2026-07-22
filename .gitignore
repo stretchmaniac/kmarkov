@@ -1,0 +1,6 @@
+__pycache__
+.pytest_cache
+.venv
+test_latex_tree
+notes.py
+scratch.py
