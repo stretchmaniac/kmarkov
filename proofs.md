@@ -209,6 +209,7 @@ For a given $\delta$ such that $f(\delta)<0$:
 
 Our goal is to show that $|c'|<|b|$, so we will be using $\delta=\pm b$. 
 Let's evaluate:
+
 $$\begin{align*}
     f(b)&=(b-c)(b-c') \\
     &= b^2-bc+c'(c-b) \\
@@ -219,7 +220,9 @@ $$\begin{align*}
     &= b^2(1+k-3a(1+k))+a^2+b^2+2kba \\
     &= a^2-b^2(3a(k+1)-k-2-2ak/b)\,.
 \end{align*}$$
+
 and, similarly,
+
 $$\begin{align*}
     f(-b)&= (-b-c)(-b-c')\\
     &= b^2+bc+c'(c+b)\\
@@ -228,9 +231,12 @@ $$\begin{align*}
     &= b^2(1+3a(k+1)-k)+a^2+b^2 \\
     &= a^2-b^2(k-2-3a(k+1))\,.
 \end{align*}$$
+
 Since $|a|\leq |b|$, we have 
+
 $$\begin{align*}f(b)<0&\iff 3a(k+1)-k-3-2ak/b>0\\
 &\iff k(3a-1-2a/b)+3(a-1)>0\end{align*}$$
+
 $$\begin{align*}f(-b)<0&\iff k-3-3a(k+1)>0\\
 &\iff k(1-3a)-3(1+a)>0\,.\end{align*}$$
 
@@ -239,6 +245,7 @@ $$k(3a-1-2a/b)+3(a-1)\geq k(3-1-2)+3(a-1)\geq 0\,, $$
 with strict inequality if $k>0$. But in the $k=0$ case, since $|a|<|b|$ it suffices to note that $k(3a-1-2a/b)+3(a-1)\geq 0$. 
 This shows that $|c'|<|b|$. 
 The other two inequalities $|a'|>|c|$ and $|b'|>|c|$ are routine:
+
 $$\begin{align*}
     a'&=3bc-a+k(3bc-b-c) \\
     &\geq 3bc-a \\
@@ -248,6 +255,7 @@ $$\begin{align*}
     &\geq 3ca-b \\
     &\geq c(3a-1)\,.
 \end{align*}$$
+
 Here we use the fact that $3bc-b-c=2bc+(b-1)(c-1)-1\geq 0$ (and similarly for $3ca-c-a$).
 
 **Case 2**: $k\geq 0$ and $b<a<0<c$. 
