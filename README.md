@@ -37,6 +37,11 @@ print(singles)
 # output: [(0, 0, 0), (-1, -1, -1), (1, 1, 1), (-2, -2, -2), (2, 2, 2)]
 ```
 
+Running Tests
+---
+This library uses `pytest`. 
+Install `pytest` with `pip install -U pytest` then run the command `pytest` from a terminal at the project directory.
+
 `KMarkov` Reference
 ---
 ```python

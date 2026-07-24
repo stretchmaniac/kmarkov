@@ -50,7 +50,7 @@ For all statements, equality of triples is irrespective of ordering.
 
 **Proof**: When $k=-1$, the $k$-Markov equation is 
 
-$$a^2+b^2+c^2-ab-bc-ca=0 $$
+$$a^2+b^2+c^2-ab-bc-ca=0$$
 
 or 
 
@@ -84,7 +84,7 @@ If $k=2$, the $k$-Markov equation is $(b+c)^2=0\iff b=-c$.
 
 **Proof**: When $a=b$, the $k$-Markov equation is 
 
-$$c^2+c(2ak-3a^2(k+1))+a^2(k+2)=0 $$
+$$c^2+c(2ak-3a^2(k+1))+a^2(k+2)=0$$
 
 or 
 
@@ -95,9 +95,9 @@ So either $-4(k+2)$ is zero, or $|4(k+2)|$ is big enough to reach a square adjac
 
 $$|4(k+2)|\geq 2|3a(k+1)-2k|-1\,. $$
 
- * When $k\geq 1$, this is $9+4k\geq \left|6(a-\frac{1}{2})(k+1)-(k-3)\right|\geq 6(k+1)|a-\frac{1}{2}|-k-3 $, or $|a-1/2|\leq \frac{5k+12}{6k+6}\leq \frac{17}{12}<\frac{3}{2}$. Thus either $a=0$ or $a=1$.
- * When $k\leq -2$, this is $-7-4k\geq |6(a-1)(k+1)+2k+6|\geq -6(k+1)|a-1|-2|k+3| $, or $|a-1|\leq \frac{-7-4k+2|k+3|}{-6(k+1)}<1 $. Hence $a=1$. 
- * When $k=0$, this is $8\geq |6a| $ or $|a|\leq 4/3$, so $a\in \{-1,0,1\}$.
+ * When $k\geq 1$, this is $9+4k\geq \left|6(a-\frac{1}{2})(k+1)-(k-3)\right|\geq 6(k+1)|a-\frac{1}{2}|-k-3$, or $|a-1/2|\leq \frac{5k+12}{6k+6}\leq \frac{17}{12}<\frac{3}{2}$. Thus either $a=0$ or $a=1$.
+ * When $k\leq -2$, this is $-7-4k\geq |6(a-1)(k+1)+2k+6|\geq -6(k+1)|a-1|-2|k+3|$, or $|a-1|\leq \frac{-7-4k+2|k+3|}{-6(k+1)}<1$. Hence $a=1$. 
+ * When $k=0$, this is $8\geq |6a|$ or $|a|\leq 4/3$, so $a\in \{-1,0,1\}$.
 
 Let us now proceed methodically by $k$. 
 
@@ -151,7 +151,7 @@ $$3bc-a+k(3bc-b-c)=\frac{b^2+kbc+c^2}{a}\qquad \qquad (1) $$
 which holds for all $k$-Markov triples where $a\neq 0$.
  * Case 1: WLOG assume $a<0<b<c$ (we won't be using any relative magnitudes of $a$, $b$ or $c$ here). The left side of equation (1) is clearly positive, since $-a>0$ and $3bc-b-c=2bc+(b-1)(c-1)-1\geq 2bc-1>0$.
  On the other hand, the right side of (1) is negative, since $b^2+kbc+c^2>0$ and $a<0$. This is a contradiction.
-  * Case 2: Here $c<b<a<0$. The left side of equation (1) again positive, as $3bc>0$, $-a>0$, and $3bc-b-c=2bc+(b-1)(c-1)-1>0 $. The right side of (1) is again clearly negative, yielding our contradiction.
+  * Case 2: Here $c<b<a<0$. The left side of equation (1) again positive, as $3bc>0$, $-a>0$, and $3bc-b-c=2bc+(b-1)(c-1)-1>0$. The right side of (1) is again clearly negative, yielding our contradiction.
 
 For the $k\leq -2$ case, the $k$-Markov equation is 
 
@@ -165,7 +165,7 @@ $$\begin{align*}
 If either all of $a,b,c$ are positive, or exactly one is positive, the term $2abc$ is strictly positive, and $(a-1)(b-1)(c-1)$ non-negative.
 Moreover, 
 
-$$abc-a-b-c\geq 0 $$
+$$abc-a-b-c\geq 0$$
 
 when $0<a<b<c$, and
 
@@ -195,11 +195,66 @@ $$b' = 3ca - b + k(3ca - c - a)$$
 
 $$c' = 3ab - c + k(3ab - a - b)$$
 
-Then $|c'|<|a|$, $|a'|>|c|$, and $|b'|>|c|$.
+Then $|c'|<|b|$, $|a'|>|c|$, and $|b'|>|c|$.
 
 **Proof**: 
 Let $f(x)=(x-c)(x-c')$. 
-If $\delta\in \mathbb{Z}$ has the same sign as $c$ such that $f(\delta)<0$, then  
+If $\delta\in \mathbb{Z}$ satisfies $f(\delta)<0$, then we must have $\min(c,c')<\delta<\max(c,c')$. 
+In particular, if $\delta<c$, then $c'<\delta<c$.
+Likewise, if $\delta>c$, then $c'>\delta>c$. 
+We can actually say more, since it's not possible for $c'$ to have a different (non-zero) sign from $c$: Statement 5 asserts that the number of positive (or negative) entries cannot change by just one from one triple to the next.
+For a given $\delta$ such that $f(\delta)<0$:
+ * If $0<\delta<c$, then $0\leq c'<\delta<c$. 
+ * If $c<\delta<0$, then $c<\delta<c'\leq 0$. 
+
+Our goal is to show that $|c'|<|b|$, so we will be using $\delta=\pm b$. 
+Let's evaluate:
+$$\begin{align*}
+    f(b)&=(b-c)(b-c') \\
+    &= b^2-bc+c'(c-b) \\
+    &= b^2-bc+(3ab-c+k(3ab-a-b))(c-b)\\
+    &= b^2-bc+3abc-3ab^2-c^2+bc+k(3ab-a-b)(c-b) \\
+    &= b^2(1-3a(1+k))+3(k+1)abc-c^2+k(-a-b)(c-b) \\
+    &= b^2(1+k-3a(1+k))-c^2+2kba+(3(k+1)abc-k(ab+bc+ca)) \\
+    &= b^2(1+k-3a(1+k))+a^2+b^2+2kba \\
+    &= a^2-b^2(3a(k+1)-k-2-2ak/b)\,.
+\end{align*}$$
+and, similarly,
+$$\begin{align*}
+    f(-b)&= (-b-c)(-b-c')\\
+    &= b^2+bc+c'(c+b)\\
+    &= b^2+bc+(3ab-c+k(3ab-a-b))(c+b) \\
+    &= b^2(1+3a(k+1)-k)+(3(k+1)abc - c^2-k(ab+bc+ca)) \\
+    &= b^2(1+3a(k+1)-k)+a^2+b^2 \\
+    &= a^2-b^2(k-2-3a(k+1))\,.
+\end{align*}$$
+Since $|a|\leq |b|$, we have 
+$$\begin{align*}f(b)<0&\iff 3a(k+1)-k-3-2ak/b>0\\
+&\iff k(3a-1-2a/b)+3(a-1)>0\end{align*}$$
+$$\begin{align*}f(-b)<0&\iff k-3-3a(k+1)>0\\
+&\iff k(1-3a)-3(1+a)>0\,.\end{align*}$$
+
+**Case 1**: $k\geq 0$ and $0<a<b<c$. Here we have 
+$$k(3a-1-2a/b)+3(a-1)\geq k(3-1-2)+3(a-1)\geq 0\,, $$
+with strict inequality if $k>0$. But in the $k=0$ case, since $|a|<|b|$ it suffices to note that $k(3a-1-2a/b)+3(a-1)\geq 0$. 
+This shows that $|c'|<|b|$. 
+The other two inequalities $|a'|>|c|$ and $|b'|>|c|$ are routine:
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &\geq 3bc-a \\
+    &> 3bc-c \\
+    &> c(3b-1) \\
+    b'&=3ca-b+k(3ca-c-a)\\
+    &\geq 3ca-b \\
+    &\geq c(3a-1)\,.
+\end{align*}$$
+Here we use the fact that $3bc-b-c=2bc+(b-1)(c-1)-1\geq 0$ (and similarly for $3ca-c-a$).
+
+**Case 2**: $k\geq 0$ and $b<a<0<c$. 
+
+**Case 3**: $k\geq 0$ and $c<b<0<a$.
+
+**Case 4**: $k\geq 0$ and $c<a<0<b$.
 
 
 
