@@ -1,6 +1,8 @@
 Characterizing k-Markov Triples
 ====
 
+_Note: GitHub does not render LaTeX very well. VSCode does a much better job._
+
 For our purposes, the $k$-Markov equation is
 
 $$a^2+b^2+c^2+k(ab+bc+ca)=3(k+1)abc\,. $$
