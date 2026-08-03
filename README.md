@@ -1,6 +1,25 @@
 $k$-Markov Triple Generator
 ===
-Basic usage:
+
+This library generates integer triple solutions $(a,b,c)\in \mathbb{Z}^3$ to the equation 
+
+$$a^2+b^2+c^2+k(ab+bc+ca)=3(k+1)abc\,,$$
+
+for fixed $k\in \mathbb{Z}$.
+This is a specialization of a Diophantine equation posed by Gyoda and Matushita ("Generalization Of Markov Diophantine Equation
+Via Generalized Cluster Algebra" in 2020). 
+Setting $k=0$ recovers the usual Markov equation $a^2+b^2+c^2=3abc$.
+
+A complete characterization of all triples for all $k$ can be found on the `proofs.md` page, found [here](proofs.md).
+
+All numbers have unlimited precision (subject to memory, of course). 
+Intermediate $k$-Markov numbers are automatically cached, if you should find yourself in a situation where the magnitude of triple is large enough such that arithmetic becomes expensive.
+
+All triples are generated via Vieta jumps. 
+This should, in general, be very fast.
+
+## Basic usage
+
 ```python
 from kmarkov import KMarkov
 

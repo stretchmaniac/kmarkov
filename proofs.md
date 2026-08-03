@@ -234,15 +234,23 @@ $$\begin{align*}
 
 Since $|a|\leq |b|$, we have 
 
-$$\begin{align*}f(b)<0&\iff 3a(k+1)-k-3-2ak/b>0\\
-&\iff k(3a-1-2a/b)+3(a-1)>0\end{align*}$$
+$$\begin{align*}f(b)<0&\impliedby 3a(k+1)-k-3-2ak/b>0\\
+&\impliedby k(3a-1-2a/b)+3(a-1)>0\end{align*}$$
 
-$$\begin{align*}f(-b)<0&\iff k-3-3a(k+1)>0\\
-&\iff k(1-3a)-3(1+a)>0\,.\end{align*}$$
+$$\begin{align*}f(-b)<0&\impliedby k-3-3a(k+1)>0\\
+&\impliedby k(1-3a)-3(1+a)>0\,.\end{align*}$$
+
+If $k=0$, we know $|a|<|b|$, so
+
+$$f(b)<0\impliedby k(3a-1-2a/b)+3(a-1)\geq 0 $$
+
+$$f(-b)<0\impliedby k(1-3a)-3(1+a)\geq 0\,. $$
 
 **Case 1**: $k\geq 0$ and $0<a<b<c$. Here we have 
+
 $$k(3a-1-2a/b)+3(a-1)\geq k(3-1-2)+3(a-1)\geq 0\,, $$
-with strict inequality if $k>0$. But in the $k=0$ case, since $|a|<|b|$ it suffices to note that $k(3a-1-2a/b)+3(a-1)\geq 0$. 
+
+with strict inequality if $k>0$. 
 This shows that $|c'|<|b|$. 
 The other two inequalities $|a'|>|c|$ and $|b'|>|c|$ are routine:
 
@@ -260,10 +268,383 @@ Here we use the fact that $3bc-b-c=2bc+(b-1)(c-1)-1\geq 0$ (and similarly for $3
 
 **Case 2**: $k\geq 0$ and $b<a<0<c$. 
 
+For $|c'|<|b|$ (using $f(-b)$):
+
+$$\begin{align*}
+    k(1-3a)-3(1+a)&=k(1+3|a|)-3(1-|a|) \\
+    &\geq 3|a|-3 \\&\geq 0
+\end{align*}$$
+
+with strict inequality if $k>0$.
+For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &=-3|bc|+|a|+k(|b|-3|bc|-|c|) \\
+    &\leq |a|-3|bc| \\
+    &\leq -2|bc| \\
+    &<-|c|\\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &= -3|ca|+|b|+k(|a|-3|ac|-|c|) \\
+    &\leq |b|-3|ca| \\
+    &< -|c|\,.
+\end{align*}$$
+
 **Case 3**: $k\geq 0$ and $c<b<0<a$.
+
+For $|c'|<|b|$ (using $f(b)$):
+
+$$\begin{align*}
+    k(3a-1-2a/b)+3(a-1)&= k(3|a|-1+2|a/b|)+3(|a|-1) \\
+    &\geq 3k|a| \\
+    &\geq 0
+\end{align*}$$
+
+with strict inequality if $k>0$. For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &=3|bc|+|a|+k(3|bc|+|b|+|c|) \\
+    &>|c| \\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &=-3|ca|+|b|+k(|c|-3|ca|-|a|) \\
+    &\leq |b|-3|ca| \\
+    &<-|c|\,. 
+\end{align*}$$
 
 **Case 4**: $k\geq 0$ and $c<a<0<b$.
 
+For $|c'|<|b|$, the situation is identical to **Case 2**.
+For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c)\\
+    &= -3|bc|+|a|+k(|c|-3|bc|-|b|) \\
+    &\leq |a|-3|bc| \\
+    &<-|c|\\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &=3|ca|-|b|+k(3|ca|+|c|+|a|) \\
+    &\geq 3|ca|-|b| \\
+    &>|c|\,.
+\end{align*}$$
+
+For the remaining cases, Statement 1 says that all triples $(a,b,c)$ for $k=-1$ have $a=b=c$. 
+Thus we can ignore the $k=-1$ case and assume that $k<-1$ instead of $k<0$ for the remaining four cases.
+
+**Case 5**: $k<-1$ and $c<b<a<0$.
+
+For $|c'|<|b|$ (using $f(b)$):
+
+$$\begin{align*}
+    k(3a-1-2a/b)+3(a-1)&= -|k|(-3|a|-1-2|a/b|)+3(1-|a|) \\
+    &=|k|(3|a|+1+2|a/b|)+3(1-|a|) \\
+    &\geq |k|(3|a|+1)+3(1-|a|) \\
+    &\geq |a|(3|k|-3)+|k|+3 \\
+    &>0\,.
+\end{align*}$$
+
+For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &= 3|bc|+|a|-|k|(3|bc|+|b|+|c|) \\
+    &\leq 3|bc|+|a|-3|bc|-|b|-|c| \\
+    &\leq |a|-|b|-|c| \\
+    &<-|c| \\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &= 3|ca|+|b|-|k|(3|ca|+|c|+|a|) \\
+    &\leq 3|ca|+|b|-6|ca|-2|c|-2|a| \\
+    &\leq -3|ca|+(|b|-|c|)-|c|-2|a| \\
+    &<-|c|\,.
+\end{align*}$$
+
+**Case 6**: $k<-1$ and $c<0<a<b$.
+
+For $|c'|<|b|$ (using $f(-b)$):
+
+$$\begin{align*}
+    k(1-3a)-3(1+a)&= -|k|(1-3|a|)-3(1+|a|) \\
+    &=|k|(3|a|-1)-3(1+|a|) \\
+    &\geq 6|a|-2-3-3|a| \\
+    &\geq 3|a|-5\,.
+\end{align*}$$
+
+This is strictly positive when $|a|>1$. 
+If $|a|=1$ and $k=-2$, Statement 4 asserts that $(a,b,c)$ contains a duplicate entry.
+So suppose $|a|=1$ and $|k|\geq 3$. 
+Then 
+
+$$\begin{align*}
+    k(1-3a)-3(1+a)&\geq 6|a|-6\geq 0\,.
+\end{align*}$$
+
+Since $|a|<|b|$ in this case, non-strict inequality is sufficient.
+For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &= -3|bc|-|a|-|k|(-3|bc|-|b|+|c|) \\
+    &=-3|bc|-|a|+|k|(3|bc|+|b|-|c|) \\
+    &\geq -3|bc|-|a|+6|bc|+2|b|-2|c| \\
+    &\geq 3|bc|+(2|b|-|a|)-2|c| \\
+    &>|c|(3|b|-2) \\
+    &>|c|\\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &=-3|ca|-|b|-|k|(-3|ca|+|c|-|a|) \\
+    &=-3|ca|-|b|+|k|(3|ca|+|a|-|c|) \\
+    &=|c|(3|ka|-3|a|-|k|)+|k||a|-|b| \\
+    &\geq |c|(3|ka|-3|a|-|k|-1) +(|c|-|b|) \\
+    &\geq |c|((|k|-1)(3|a|-1)-2)\,.
+\end{align*}$$
+
+This is greater than $|c|$ if $|k|>2$ or $|a|>1$. 
+But statement 4 says that if $a=1$ and $k=-2$, the only triples $(a,b,c)$ have duplicates and fall outside the scope of our current statement.
+
+**Case 7**: $k<-1$ and $a<0<b<c$.
+
+For $|c'|<|b|$ (using $f(b)$):
+
+$$\begin{align*}
+    k(3a-1-2a/b)+3(a-1)&=-|k|(-3|a|-1+2|a/b|)+3(-|a|-1) \\
+    &=|k|(3|a|+1-2|a/b|)-3(|a|+1) \\
+    &\geq |k|(3|a|-1)-3(|a|+1)\,.
+\end{align*}$$
+
+This is the same form that appears in  **Case 6**.
+
+For $|a'|$ and $|b'|$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &= 3|bc|+|a|-|k|(3|bc|-|b|-|c|) \\
+    &=3|bc|+|a|+|k|(|c|-|b|-3|bc|) \\
+    &\leq 3|bc|+|a|+2|c|-2|b|-6|bc| \\
+    &\leq -3|bc|-2|c|+(|a|-|b|)-|b| \\
+    &< -|c|(3|b|-2) \\
+    &< -|c|\\
+    b'&=3ca-b+k(3ca-c-a)\\
+    &=-3|ca|-|b|-|k|(-3|ca|-|c|+|a|) \\
+    &= -3|ca|-|b|+|k|(3|ca|+|c|-|a|) \\
+    &\geq -3|ca|-|b|+6|ca|+2|c|-2|a| \\
+    &\geq (3|ca|-|a|)+(|c|-|b|)+(|c|-|a|) \\
+    &>2|ca|+(|ca|-|a|) \\
+    &>|c|\,.
+\end{align*}$$
+
+Note again that $|bc|-|b|-|c|+1=(|b|-1)(|c|-1)\geq 0$.
+
+**Case 8**: $k<-1$ and $b<0<a<c$.
+
+For $|c'|<|b|$, the situation is equivalent to **Case 6**.
+
+For $a'$ and $b'$:
+
+$$\begin{align*}
+    a'&=3bc-a+k(3bc-b-c) \\
+    &= -3|bc|-|a|-|k|(-3|bc|+|b|-|c|) \\
+    &= -3|bc|-|a|+|k|(3|bc|+|c|-|b|) \\
+    &\geq -3|bc|-|a|+6|bc|+2|c|-2|b| \\
+    &\geq 3|bc|-|a|+2(|c|-|b|) \\
+    &\geq 2|bc|+(|bc|-|a|) \\
+    &>|c| \\
+    b'&=3ca-b+k(3ca-c-a) \\
+    &= 3|ca|+|b|-|k|(3|ca|-|c|-|a|) \\
+    &= 3|ca|+|b|+|k|(|c|-|a|-3|ca|) \\
+    &= |c|(3|a|+|k|-3|ak|)+|b|-|ka| \\
+    &= |c|(3|a|+|k|-3|ak|+1)+(|b|-|c|) - |ka| \\
+    &< |c|((3|a|-1)(-|k|+1)+2)\,.
+\end{align*}$$
+
+If $|a|>1$ or $|k|>2$, this means $|b'|<-|c|$.
+But if $k=-2$ and $a=1$, Statement 4 asserts that $(a,b,c)$ contains a duplicate entry, which falls outside the scope of the current statement.
+
+**Statement 7**: 
+Let $(a,b,c)$ be a $k$-Markov triple with $0<|a|\leq |b|\leq |c|$ and no duplicate entries.
+Let $a',b',c'$ be the Vieta jump values of $a$, $b$ and $c$, respectively.
+Then $(a',b,c)\neq (a,b',c)$, even without considering order.
+Also, $(a',b,c)$ and $(a,b',c)$ consists of non-zero entries with no duplicates.
+
+_Proof_: We know from Statement 6 that $|a'|>|c|\geq |a|$. 
+If $(a',b,c)=(a,b',c)$, then it must be that $a'=b'$. 
+But then $a=b$, a contradiction. 
+
+For the second part, we know that $|a'|>|c|\geq |b|$, so $a'\neq b$ and $a'\neq c$. This means that $(a',b,c)$ contains no zero entries and no duplicates. A parallel argument suffices for $(a,b',c)$.
+
+
+Classification
+---
+
+We use the notation $(a,b,c)\to \begin{cases}(a',b,c)\\(a,b',c)\\(a,b,c')\end{cases}$ to display the three possible Vieta jumps that a triple can make.
+
+### $k=-2$
+Let $(a,b,c)$ be a triple. Statement 2 characterizes all triples with one entry zero: $(a,b,c)\in \{(0,x,x):x\in \mathbb{Z}\}$. 
+For $x=0$, we have jumps 
+
+$$(0,0,0)\to \begin{cases}
+    (0,0,0) \\ (0,0,0) \\ (0,0,0)
+\end{cases}\,.$$
+
+This shows its singleton status. For $x=1$:
+
+$$(0,1,1)\to \begin{cases}
+    (1,1,1) \\ (0,1,1) \\ (0,1,1)
+\end{cases}$$
+
+with 
+
+$$(1,1,1)\to \begin{cases}
+    (0,1,1) \\ (1,0,1) \\ (1,1,0)
+\end{cases}$$
+
+This shows that $(0,1,1)$ and $(1,1,1)$ are a so-called "isolated pair" (the only one among all $k$).
+For all other $x$, we have 
+
+$$(0,x,x)\to\begin{cases}
+    (x(4-3x),x,x) \\ (0,x,x) \\ (0,x,x)
+\end{cases}$$
+
+with 
+
+$$(x(4-3x),x,x)\to\begin{cases}
+    (0,x,x)\\ (x(4-3x),9x(x-1)^2,x) \\ (x(4-3x), x, 9x(x-1)^2)
+\end{cases}\,.$$
+
+Note that $x(4-3x)=9x(x-1)^2$ has no integral solutions with $x\neq 0$, so the triple $(x(4-3x),9x(x-1)^2,x)$ does not have duplicate entries.
+Moreover, if $x\notin\{0,1\}$, $(x,x(4-3x),9x(x-1)^2)=(y,y(4-3y),9y(y-1)^2)$ implies that $x=y$ (even without considering order, since $x$ and $y$ have the smallest magnitude in their respective triple).
+
+Statement 3 characterizes all triples with duplicate entries; we've seen them above already. 
+All triples without duplicates and without zero entries have Vieta jumps to strictly smaller triples by Statement 6 ("smaller" here means in terms of the magnitude of largest entry).
+In particular, they must be reachable by Vieta jump to a triple of the form $(x(4-3x), x, 9x(x-1)^2)$ (with $x\notin\{0,1\}$), since that is the only option from above that isn't a singleton or isolated pair.
+
+Statement 7 assures us that the trees generated by Vieta jumps from $(x,x(4-3x),9x(x-1)^2)$ ($x\notin \{0,1\}$) are full binary trees, as the root triple $(x,x(4-3x),9x(x-1)^2)$ contains no duplicates or zero entries.
+
+Finally, identical triples cannot occur in two distinct places within the full binary trees, as a triple has a unique path of Vieta jumps to a triple of the form $(x,x(4-3x),9x(x-1)^2)$, and Vieta jumps are reversible.
+
+### $k=-1$
+
+Statement 1 completely characterizes all triples $(a,b,b)$ for $k=-1$.
+
+### $k=0$
+
+Statement 2 characterizes all triples with zero as an entry. 
+There is only one, $(0,0,0)$. 
+This triple is a singleton, as 
+
+$$(0,0,0)\to\begin{cases}
+    (0,0,0)\\(0,0,0)\\(0,0,0)
+\end{cases}\,.$$
+
+Statement 3 characterizes all triples with duplicate entries; for $k=0$ they are $(0,0,0),(1,1,1),(1,2,1),(-1,-1,1),(-1,2,-1)$. 
+We've already considered $(0,0,0)$, let's look at the others: 
+
+$$(1,1,1)\to\begin{cases}
+    (2,1,1) \\ (1,2,1) \\ (1,1,2)
+\end{cases}$$
+
+$$(1,2,1)\to\begin{cases}
+    (5,2,1) \\ (1,1,1) \\ (1,2,5)
+\end{cases}\,.$$
+
+This takes care of $(1,1,1)$ and $(1,2,1)$. For the remaining:
+
+$$(-1,-1,1)\to \begin{cases}
+    (-2,-1,1) \\ (-1,-2,1) \\ (-1,-1,2)
+\end{cases}$$
+
+$$(-1,2,-1)\to\begin{cases}
+    (-5,2,-1) \\ (-1,1,-1) \\ (-1,2,-5)
+\end{cases}$$
+
+Hence we get the unique tree 
+
+```
+(1,1,1) -- (1,2,1) -- (1,5,2)< 
+
+        / (-1,2,-1) -- (-1, -5, 2)<
+(-1,-1,1)
+        \ (-1, -2, 1)<
+```
+Statement 3 characterizes all triples with duplicate entries; we've seen them above already. 
+All triples without duplicates and without zero entries have Vieta jumps to strictly smaller triples by Statement 6 ("smaller" here means in terms of the magnitude of largest entry).
+In particular, they must be reachable by Vieta jump to a triple in $\{(1,2,1),(-1,2,-1),(-1,-1,1)\}$, since those are the only options from above that isn't a singleton.
+
+Statement 7 assures us that the trees generated by $(1,5,2)$, $(-1,-5,2)$ and $(-1,-2,1)$ are full binary trees.
+
+Finally, identical triples cannot occur in two distinct places within the full binary trees, as a triple has a unique path of Vieta jumps to a one of $(1,5,2)$, $(-1,-5,2)$ or $(-1,-2,1)$ and Vieta jumps are reversible.
+
+### $k=2$
+
+Statement 2 characterizes all triples with zero as an entry.
+For $k=2$, these are $(0,x,-x)$ for all integer $x$.
+When $x=0$, we have the triple $(0,0,0)$ which has the usual jumps:
+
+$$(0,0,0)\to\begin{cases}
+    (0,0,0) \\ (0,0,0) \\ (0,0,0)
+\end{cases}$$
+
+For non-zero $x$, we have 
+
+$$(0,x,-x)\to\begin{cases}
+    (-9x^2,x,-x) \\ (0,x,-x) \\ (0,x,-x)
+\end{cases}\,.$$
+
+When $x\neq 0$, the triple $(x,-9x^2,-x)$ consists of unique, non-zero entries. 
+Considering $x,y\geq 0$, we clearly have $(0,x,-x)=(0,y,-y)\implies x=y$ (even without considering order). 
+
+Statement 3 characterizes all triples with duplicate entries; they are $(0,0,0), (1,1,1), (1,4,1)$.
+We've seen $(0,0,0)$ already, but not $(1,1,1)$ or $(1,4,1)$. 
+We have 
+
+$$(1,1,1)\to \begin{cases}
+    (4,1,1) \\ (1,4,1) \\ (1,1,4)
+\end{cases}$$
+
+and 
+
+$$(1,4,1)\to\begin{cases}
+    (25,4,1) \\ (1,1,1) \\ (1,4,25)
+\end{cases}\,.$$
+
+All triples without duplicate entries and without zero entries have Vieta jumps to strictly smaller triples by Statement 6 ("smaller" here means in terms of the magnitude of largest entry).
+In particular, they must be reachable by Vieta jump to a triple in $\{(1,1,1),(1,4,1)\}\cup \{(0,x,-x):x>0\}$, since those are the only options from above that isn't a singleton.
+
+Statement 7 assures us that the trees generated by $(x,-9x^2,-x)$ and $(1,25,4)$ are full binary trees.
+
+Finally, identical triples cannot occur in two distinct places within the full binary trees, as a triple has a unique path of Vieta jumps to a one of $(1,25,4)$, or $(x,-9x^2,-x)$ for some positive $x$, and Vieta jumps are reversible.
+
+### $k\notin \{-2,-1,0,2\}$
+
+Statement 2 characterizes all triples with zero as an entry; there is only $(0,0,0)$ when $k\notin \{-2,2\}$. 
+The triple $(0,0,0)$ has the usual jumps: 
+
+$$(0,0,0)\to\begin{cases}
+    (0,0,0) \\ (0,0,0) \\ (0,0,0)
+\end{cases}\,.$$
+
+Statement 3 characterizes all triples with duplicate entries, for $k\notin \{-2,-1,0\}$ these are $(0,0,0), (1,1,1)$ and $(1,k+2,1)$.
+We've already seen $(0,0,0)$.
+We find that 
+
+$$(1,1,1)\to\begin{cases}
+    (2+k,1,1) \\ (1,2+k,1) \\ (1,1,2+k)
+\end{cases}$$
+
+and 
+
+$$(1,2+k,1)\to\begin{cases}
+    (2k^2 + 6k + 5,2+k,1) \\ (1,1,1) \\ (1,2+k,2k^2+6k+5)
+\end{cases}\,.$$
+
+Now $2+k=0$ only when $k=-2$, and $2k^2+6k+5=0$ has no solutions for integer $k$. 
+Moreover, $2+k=2k^2+6k+5$ has $k=-1$ as its only integer solution. 
+So when $k\notin \{-2,-1,0,2\}$, the triple $(1,2+k,2k^2+6k+5)$ is a triple with distinct, non-zero entries.
+
+All triples without duplicate entries and without zero entries have Vieta jumps to strictly smaller triples by Statement 6 ("smaller" here means in terms of the magnitude of largest entry).
+In particular, they must be reachable by Vieta jump to a triple in $\{(1,1,1),(1,k+2,1)\}$, since those are the only options from above that isn't a singleton.
+
+Statement 7 assures us that the tree generated by $(1,2k^2+6k+5,k+2)$ is a full binary tree.
+
+Finally, identical triples cannot occur in two distinct places within the full binary tree, as a triple has a unique path of Vieta jumps to $(1,k+2,1)$, and Vieta jumps are reversible.
 
 
 
