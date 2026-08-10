@@ -1,12 +1,12 @@
-from binary_tree import BinaryTree, TreeNode
-from kmarkov_tree import KMarkovTree
+from kmarkov.binary_tree import BinaryTree, TreeNode
+from kmarkov.kmarkov_tree import KMarkovTree
 from collections.abc import Callable
-from triple_location import TripleLocation
+from kmarkov.triple_location import TripleLocation
 from typing import Any
 
 import heapq
 
-from triple_utils import Triple, tripleAllOnes, tripleMagnitude, triplesEqual
+from kmarkov.triple_utils import Triple, tripleAllOnes, tripleMagnitude, triplesEqual
 
 type _EnumerateHeapEntry = tuple[int, Triple, Callable[[], list[Any]]]
 

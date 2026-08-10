@@ -1,5 +1,5 @@
-from triple_utils import Triple
-from binary_tree import BinaryTree
+from kmarkov.triple_utils import Triple
+from kmarkov.binary_tree import BinaryTree
 
 # A k-Markov tree usually has degenerate triples above the strictly binary tree.
 # We'd like to store these along with the tree. 

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kmarkov"
+version = "0.0.1"
+dependencies = [
+    "pytest>=7.0.0"
+]
+requires-python = ">= 3.10"
+authors = [
+    {name = "Alan Koval"}
+]
+description = "Generates all generalized Markov triples (as in Gyoda and Matushita), i.e., integer solutions to a^2 + b^2 + c^2 + k(ab + bc + ca) = 3(k+1)abc"
+readme = "README.md"
+license = "MIT"

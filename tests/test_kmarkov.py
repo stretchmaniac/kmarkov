@@ -1,12 +1,11 @@
-from kmarkov import KMarkov
-from triple_location import TripleLocation
+from kmarkov.kmarkov import KMarkov
+from kmarkov.triple_location import TripleLocation
 from pathlib import Path
-from triple_utils import tripleMagnitude, triplesEqual
-from binary_tree import TreeNode
+from kmarkov.triple_utils import tripleMagnitude, triplesEqual
+from kmarkov.binary_tree import TreeNode
 import math
 import ast
-
-type Triple = tuple[int, int, int]
+from kmarkov.triple_utils import Triple
 
 # generate files containing brute-forced lists of all k-markov triples, for testing purposes
 def bruteSolutions(k: int) -> list[Triple]:

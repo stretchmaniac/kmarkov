@@ -2,9 +2,9 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from kmarkov import KMarkov # avoid circular runtime dependency
+    from kmarkov.kmarkov import KMarkov # avoid circular runtime dependency
 
-from triple_utils import Triple, tripleMagnitude, triplesEqual
+from kmarkov.triple_utils import Triple, tripleMagnitude, triplesEqual
 
 # This determines the type (singleton, isolated pair, or tree) of the specified triple,
 # and if it is a part of a tree, the route to the triple from the root of the binary tree.

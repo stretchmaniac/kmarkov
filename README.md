@@ -18,6 +18,21 @@ Intermediate $k$-Markov numbers are automatically cached, if you should find you
 All triples are generated via Vieta jumps. 
 This should, in general, be very fast.
 
+## Installation
+For usage in your project:
+```
+pip install git+https://github.com/stretchmaniac/kmarkov.git
+```
+
+To build/test this package, setup a clean virtual environment
+```
+python -m venv .venv
+```
+Then install in editable mode:
+```
+pip install -e .
+```
+
 ## Basic usage
 
 ```python
@@ -59,7 +74,7 @@ print(singles)
 Running Tests
 ---
 This library uses `pytest`. 
-Install `pytest` with `pip install -U pytest` then run the command `pytest` from a terminal at the project directory.
+Run the command `pytest` from a terminal at the project directory.
 
 `KMarkov` Reference
 ---

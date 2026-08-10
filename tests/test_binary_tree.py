@@ -1,4 +1,4 @@
-from binary_tree import BinaryTree, TreeNode
+from kmarkov import BinaryTree, TreeNode
 
 # generates a selection of routes equivalent to the given route
 def genEquivRoutes(route: list[int]) -> list[list[int]]:
