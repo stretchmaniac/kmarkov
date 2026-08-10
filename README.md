@@ -74,7 +74,7 @@ print(singles)
 Running Tests
 ---
 This library uses `pytest`. 
-Run the command `pytest` from a terminal at the project directory.
+Run the command `pytest` from a terminal within the `tests` directory.
 
 `KMarkov` Reference
 ---
